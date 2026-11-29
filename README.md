@@ -53,3 +53,14 @@ Guarantee that a passphrase is completely secure.
 Monitor company computers or networks.
 
 Replace other security protections, such as multifactor authentication.
+
+
+
+# Testing 
+
+
+| Input | Output | Status |
+| :---   |     :---:    |   ---: |
+| Clicked the run button   |  Enter password  |   Works  |
+| Entered the password with less than 15 chars| Your password is invalid try again | Works | 
+| Enter password with more than 15 chars | Access granted | Works | 
