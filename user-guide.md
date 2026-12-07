@@ -16,8 +16,10 @@ Passphrase Coach helps people understand whether their passphrases are long enou
 
 
 
-**How to Use the Program**
+--- 
 
+
+# How it works 
 
 
 - When prompted, enter your passphrase.
