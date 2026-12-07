@@ -64,3 +64,23 @@ Replace other security protections, such as multifactor authentication.
 | Clicked the run button   |  Enter password  |   Works  |
 | Entered the password with less than 15 chars| Your password is invalid try again | Works | 
 | Enter password with more than 15 chars | Access granted | Works | 
+
+
+# Service Learning Reflection
+
+What problem does your tool solve 
+
+With my tool, it helps older people know what their password isn't strong enough to use and it tells them when it's a good password 
+
+Who in the real world could use it? 
+
+Anyone who has a computer and python installed 
+
+What did you learn about the people your tool is for while building it? 
+
+While working on my project, I realized why so many people get frustrated when creating passwords. So I made a simple script to tell when a user has successfully made a password/passphrase that is suitable. 
+
+How does your project connect to cybersecurity or IT work in a real job?
+
+It helps  because password security is an important part of protecting computers, accounts, and personal information. In a real IT or cybersecurity job, professionals help users create secure passwords, protect accounts, and reduce the risk of unauthorized access. My tool demonstrates how a simple program can educate users and encourage safer security habits.
+
