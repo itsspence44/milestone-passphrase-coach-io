@@ -64,7 +64,7 @@ Replace other security protections, such as multifactor authentication.
 | Clicked the run button   |  Enter password  |   Works  |
 | Entered the password with less than 15 chars| Your password is invalid try again | Works | 
 | Enter password with more than 15 chars | Access granted | Works | 
-
+| Enter a password with special chars | Has to be 15 chars for it work | Works | 
 
 # Service Learning Reflection
 
