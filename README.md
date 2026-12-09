@@ -62,9 +62,9 @@ Replace other security protections, such as multifactor authentication.
 | Input | Output | Status |
 | :---   |     :---:    |   ---: |
 | Clicked the run button   |  Enter password  |   Works  |
-| Entered the password with less than 15 chars| Your password is invalid try again | Works | 
-| Enter password with more than 15 chars | Access granted | Works | 
-| Enter a password with special chars | Has to be 15 chars for it work | Works | 
+| Entered the password with less than 15 characters| Your password is invalid try again | Works | 
+| Enter password with more than 15 characters | Access granted | Works | 
+| Enter a password with special characters| Has to be 15 chars for it work | Works | 
 
 
 
