@@ -21,7 +21,6 @@ def load_data(filename):
         print("There was a problem reading the CSV file.")
         return []
 
-
 csv_file = Path(__file__).with_name("passphrase_rules.csv")
 rules = load_data(csv_file)
 
@@ -30,7 +29,6 @@ minimum_length = 15
 for rule in rules:
     if rule["rule"] == "minimum_length":
         minimum_length = rule["value"]
-
 
 while True:
     try:
@@ -64,11 +62,7 @@ while True:
     except EOFError:
         print("\nInput ended. Closing program.")
         break
-
-
-
-
-
+        
 import string
 
 special_characters = string.punctuation
