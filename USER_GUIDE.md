@@ -1,7 +1,7 @@
 # What it does 
 
-This is a passphrase python program that I made. This helps users to make a stronger password so they don't get hacked! The program has a few features such as a quit command when you don't want to run the script anymore. Another feature it has is recommending special characters  !, @, #, or &. 
-
+This is a passphrase python program that I made. This helps users to make a stronger password so they don't get hacked! The program has a few features such as a quit command when you don't want to run the script anymore. Another feature it has is recommending special characters  !, @, #, or &. For making your password more suitable 
+ 
 **Down below tells you how it works!**
 
 
