@@ -1,30 +1,25 @@
 # What it does 
 
-Passphrase Coach helps people understand whether their passphrases are long enough and gives them simple advice on creating stronger ones. When you enter a passphrase that is shorter than 15 characters, the program tells you to create a longer one.
+This is a passphrase python program, it helps users to make a stronger password so they don't get hacked! The program has a few features such as a quit command when you don't want to run the script anymore. Another feature it has is recommending special characters  !, @, #, or &. 
 
 **How it works**
 
-- Make sure you have python installed on vscode
+- User makes a password up if it meets the requirements it ends the program
 
-- Download the passphrase project
-
-- Open the project folder
-
-- Run the program using vscode
-
-- Follow what it says
-
+- If the user hasn't you are forced to make a password until it meets the required 15 length password.
 
 
 --- 
 
 # How to use the program 
 
+- Have vscode or any thing that can run python installed on your computer 
 
-- When prompted, enter your passphrase.
+- Hit the run or play icon on the top right hand of the screen
 
-- The program checks whether it is at least 15 characters long.
+- Follow what it says with the instructions
 
-- If it is too short, follow the message and try a longer passphrase
+- When you make a password too short it makes you try it again 
 
-- Continue following the prompts until you are finished.
+- You can also force quit the program by typing Y when you get the prompt "Do you want to continue Y/N"
+
