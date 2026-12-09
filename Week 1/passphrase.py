@@ -65,3 +65,17 @@ while True:
     except EOFError:
         print("\nInput ended. Closing program.")
         break
+
+
+
+
+
+import string
+
+special_characters = string.punctuation
+
+if any(char in special_characters for char in passphrase):
+    print("Your passphrase contains a special character!")
+
+else:
+    print("Consider adding a special character like !, @, #, or &.")
