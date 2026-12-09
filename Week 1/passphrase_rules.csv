@@ -1,1 +1,4 @@
 
+rule,value,message
+minimum_length,15,Use at least 15 characters
+common_password,password,Avoid common passwords
