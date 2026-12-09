@@ -1,47 +1,6 @@
-passphrase = input("What is your passphrase:")
-print(passphrase)
-
-if passphrase == "passphrase":
-    print("passphrase is too simple, please enter a new passphrase that is 15 characters")
-
-else:
-    print("Enter a longer passphrase that is over 15 characters")
-
-choice = input("Do you want to continue? (Y/N?): ")
-
-if len(passphrase) < 15:
-     print("Your passphrase is too short. Please use at least 15 characters.")
-
-else:
-    print("Your passphrase meets the length requirement.")
-
-if choice.lower() == "N":
-    print("Closing program.")
-
-else:
-    user = input("Enter a new passphrase:")
-    print(user)
-
-    choice = input("Do you want to continue? (Y/N?): ")
-
-    if choice.lower() == "N":
-        print("Closing program.")
-        
-
-    else:
-        passphrase = input("Enter a passphrase: ")
-
-choice = input ("Enter your passphrase:")
-
-if len(choice) >=  15:
-     print("You may continue:")
-
-
-else: 
-    print("passphrase isn't met: ")
-
 
 import csv
+from pathlib import Path
 
 def load_data(filename):
     try:
@@ -59,10 +18,50 @@ def load_data(filename):
         print("CSV file not found.")
         return []
 
-    except (OSError, csv.Error, ValueError):
+    except (OSError, csv.Error, ValueError, KeyError):
         print("There was a problem reading the CSV file.")
         return []
 
 
-rules = load_data("passphrase_rules.csv")
-print(rules)
+csv_file = Path(__file__).with_name("passphrase_rules.csv")
+rules = load_data(csv_file)
+
+minimum_length = 15
+
+for rule in rules:
+    if rule["rule"] == "minimum_length":
+        minimum_length = rule["value"]
+
+
+while True:
+    try:
+        passphrase = input("What is your passphrase? ")
+
+        if passphrase.lower() in ["password", "passphrase"]:
+            print("That passphrase is too common. Please try another.")
+
+        elif len(passphrase) < minimum_length:
+            print("Your passphrase is too short.")
+            print(f"Please use at least {minimum_length} characters.")
+
+        else:
+            print("Your passphrase meets the length requirement!")
+            print("Closing program.")
+            break
+
+        print()
+        choice = input("Do you want to continue? (Y/N): ")
+
+        if choice.lower().strip() == "n":
+            print("Closing program.")
+            break
+
+        elif choice.lower().strip() == "y":
+            continue
+
+        else:
+            print("Please enter Y or N.")
+
+    except EOFError:
+        print("\nInput ended. Closing program.")
+        break
